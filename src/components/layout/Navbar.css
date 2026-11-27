@@ -1,0 +1,44 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    white-space: nowrap;
+}
+
+.navbar::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-link {
+    flex-shrink: 0;
+
+    padding: 0.6rem 1rem;
+    /* border-radius: 999px; */
+    -webkit-text-stroke: 0.3px var(--accent);
+
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+
+.nav-link:hover {
+    background: var(--accent);
+    color: var(--text-h);
+}
+
+.nav-link.active {
+    background: var(--accent-bg);
+    border: 1px dotted var(--accent);
+    color: var(--text-h);
+}

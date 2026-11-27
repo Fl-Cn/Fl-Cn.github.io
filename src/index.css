@@ -1,0 +1,368 @@
+
+:root {
+  --header-height: 64px;
+  --project-padding: 24px;
+  --project-height: calc(100dvh - var(--header-height));
+  --media-max-height: 60dvh;
+
+  /* ==============================
+     FONT PRESETS
+     ============================== */
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: var(--sans);
+  --mono: ui-monospace, Consolas, monospace;
+
+  /* Default preset */
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: 0.18px;
+
+  --text: #aeb8c5;
+  --text-h: #f1f5f9;
+  --bg: #0f141a;
+  --border: #29323d;
+  --code-bg: #171d24;
+  --accent: #fb923c;
+  --accent-bg: rgb(251 146 60 / 13%);
+  --accent-border: rgb(251 146 60 / 48%);
+  --social-bg: rgb(30 38 48 / 70%);
+  --shadow:
+    rgb(0 0 0 / 50%) 0 12px 24px -6px,
+    rgb(0 0 0 / 30%) 0 6px 12px -4px;
+
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light dark;
+}
+
+/* =========================================
+   LIGHT THEME - BLUE
+   ========================================= */
+
+/* :root[data-theme="light"] {
+  --text: #4b5563;
+  --text-h: #111827;
+  --bg: #f8fafc;
+  --border: #d9e0e7;
+  --code-bg: #eef2f6;
+  --accent: #f97316;
+  --accent-bg: rgb(249 115 22 / 10%);
+  --accent-border: rgb(249 115 22 / 40%);
+  --social-bg: rgb(226 232 240 / 55%);
+  --shadow:
+    rgb(15 23 42 / 8%) 0 10px 20px -5px,
+    rgb(15 23 42 / 4%) 0 4px 8px -3px;
+} */
+
+
+/* =========================================
+   DARK THEME - BLUE
+   ========================================= */
+
+/* :root[data-theme="dark"] {
+  --text: #aeb8c5;
+  --text-h: #f1f5f9;
+  --bg: #0f141a;
+  --border: #29323d;
+  --code-bg: #171d24;
+  --accent: #fb923c;
+  --accent-bg: rgb(251 146 60 / 13%);
+  --accent-border: rgb(251 146 60 / 48%);
+  --social-bg: rgb(30 38 48 / 70%);
+  --shadow:
+    rgb(0 0 0 / 50%) 0 12px 24px -6px,
+    rgb(0 0 0 / 30%) 0 6px 12px -4px;
+} */
+
+
+/* =========================================
+   LIGHT THEME — GREEN
+   ========================================= */
+
+:root[data-theme="light"] {
+  --text: #465b56;
+  --text-h: #142b26;
+  --bg: #f5faf8;
+  --border: #d3e4de;
+  --code-bg: #e9f2ee;
+
+  --accent: #e87932;
+  --accent-bg: rgb(232 121 50 / 10%);
+  --accent-border: rgb(232 121 50 / 40%);
+
+  --social-bg: rgb(0 123 107 / 7%);
+
+  --shadow:
+    rgb(0 55 45 / 8%) 0 10px 20px -5px,
+    rgb(0 55 45 / 4%) 0 4px 8px -3px;
+}
+
+
+/* =========================================
+   DARK THEME — DEEP GREEN
+   ========================================= */
+
+:root[data-theme="dark"] {
+  --text: #a9c2ba;
+  --text-h: #edf8f3;
+  --bg: #0b1714;
+  --border: #263f37;
+  --code-bg: #12231e;
+
+  --accent: #fb923c;
+  --accent-bg: rgb(251 146 60 / 13%);
+  --accent-border: rgb(251 146 60 / 48%);
+
+  --social-bg: rgb(0 123 107 / 16%);
+
+  --shadow:
+    rgb(0 0 0 / 45%) 0 12px 24px -6px,
+    rgb(0 0 0 / 30%) 0 6px 12px -4px;
+}
+
+
+/* =========================================
+   GLOBAL
+   ========================================= */
+
+html {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: var(--header-height);
+  background: var(--bg);
+  scrollbar-color: var(--accent-border) transparent;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+}
+
+.app {
+  padding-top: calc(var(--header-height) + 12px);
+}
+
+#root {
+  width: min(1126px, 100%);
+  min-height: 100svh;
+  box-sizing: border-box;
+  margin: 0 auto;
+  border-inline: 1px solid var(--border);
+
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+
+/* =========================================
+   TYPOGRAPHY
+   ========================================= */
+
+h1,
+h2 {
+  margin-top: 0;
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  margin-bottom: 32px;
+  font-size: 56px;
+  letter-spacing: -1.68px;
+}
+
+h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  line-height: 1.18;
+  letter-spacing: -0.24px;
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+  font-family: var(--mono);
+}
+
+code {
+  padding: 4px 8px;
+  background: var(--code-bg);
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+
+/* =========================================
+   LAYOUT
+   ========================================= */
+
+.page-content {
+  padding: 1rem;
+}
+
+.learning-page,
+.interests-page,
+.hobbies-page {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+
+/* =========================================
+   RESPONSIVE — TABLET
+   ========================================= */
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE — MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+  .learning-page,
+  .interests-page,
+  .hobbies-page {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+}
+
+
+/* =========================================
+   01 — SYSTEM
+   ========================================= */
+
+:root[data-font="system"] {
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: var(--sans);
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+
+/* =========================================
+   02 — EDITORIAL
+   ========================================= */
+
+:root[data-font="editorial"] {
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+  --mono: "SFMono-Regular", Consolas, monospace;
+}
+
+
+/* =========================================
+   03 — SWISS
+   Helvetica + Menlo
+   ========================================= */
+
+:root[data-font="swiss"] {
+  --sans: Helvetica, Arial, sans-serif;
+  --heading: Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+
+/* =========================================
+   04 — RAW / INDEPENDENT
+   Times + Arial + Courier
+   ========================================= */
+
+:root[data-font="raw"] {
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: "Times New Roman", Times, serif;
+  --mono: "Courier New", monospace;
+}
+
+
+/* =========================================
+   05 — INDUSTRIAL
+   Arial Narrow + Arial + Consolas
+   ========================================= */
+
+:root[data-font="industrial"] {
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+  --mono: Consolas, "SFMono-Regular", monospace;
+}
+
+
+/* =========================================
+   06 — TECHNICAL
+   Monospace dominant
+   ========================================= */
+
+:root[data-font="technical"] {
+  --sans: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --heading: var(--sans);
+  --mono: var(--sans);
+}
+
+/* =========================================
+   07 — CONTRAST
+   ========================================= */
+
+:root[data-font="contrast"] {
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+  --mono: "SFMono-Regular", Consolas, monospace;
+}
+
+/* =========================================
+   08 — DIGITAL
+   ========================================= */
+
+:root[data-font="digital"] {
+  --sans: "Courier New", "Lucida Console", monospace;
+  --heading: "Courier New", "Lucida Console", monospace;
+  --mono: "Lucida Console", Consolas, monospace;
+}
+
+/* =========================================
+   09 — Brutalist
+   ========================================= */
+
+:root[data-font="brutalist"] {
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: "Arial Black", Impact, sans-serif;
+  --mono: Consolas, "Courier New", monospace;
+}
+
+/* =========================================
+   10 — Brutalist Neue
+   ========================================= */
+
+:root[data-font="brutalist-neue"] {
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --heading: "Arial Black", Impact, sans-serif;
+  --mono: "Courier New", Consolas, monospace;
+}

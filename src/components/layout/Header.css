@@ -1,0 +1,136 @@
+:root {
+    --header-height: 64px;
+}
+
+:root:has(.header-hidden) {
+    --header-height: 0px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+
+    height: var(--header-height);
+    z-index: 1000;
+
+    backdrop-filter: blur(12px) saturate(150%) contrast(1.5);
+    -webkit-backdrop-filter: blur(12px) saturate(150%) contrast(1.5);
+
+    background: var(--accent-bg);
+    border-bottom: 1px solid var(--accent-border);
+
+    
+    transform: translateY(0);
+    opacity: 1;
+    transition:
+        transform 0.25s ease,
+        opacity 0.2s ease;
+
+
+}
+
+
+.header-hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 0.75rem;
+}
+
+.header-right nav,
+.header-right .navbar {
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+
+.header-content {
+    max-width: 1400px;
+    height: 64px;
+    margin: 0 auto;
+    padding: 0 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+    border: none;
+    background: none;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header-button,
+.show-header-button {
+    border: 1px solid var(--accent-border);
+    /* border-radius: 8px; */
+    padding: 0.45rem 0.7rem;
+
+    background: transparent;
+    color: var(--text-h);
+
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.1s ease;
+}
+
+.header-button:hover,
+.show-header-button:hover {
+    background: var(--bg);
+    color: var(--accent);
+}
+
+.header-button:active,
+.show-header-button:active {
+    transform: scale(0.96);
+}
+
+.show-header-button {
+    position: fixed;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 1001;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: var(--accent-bg);
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        padding: 0 1rem;
+    }
+
+    .site-title {
+        font-size: 1.1rem;
+    }
+
+    .header-button {
+        padding: 0.4rem 0.55rem;
+        font-size: 0.8rem;
+    }
+}

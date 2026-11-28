@@ -234,7 +234,7 @@
 }
 
 
-@container (max-width: 50%) {
+@container (max-width: 25rem) {
     .arrow {
         width: auto;
         max-width: 7rem;

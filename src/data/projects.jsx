@@ -1,3 +1,11 @@
+import proj0img0 from '../assets/images/projects/project0/proj0img0.png'
+import proj0img1 from '../assets/images/projects/project0/proj0img1.png'
+import proj1img0 from "../assets/images/projects/project1/proj1img0.png"
+import proj1img1 from "../assets/images/projects/project1/proj1img1.png"
+import proj3img0 from  "../assets/images/projects/project3/proj3img0.gif"
+
+
+
 
 
 export const projects = [
@@ -11,7 +19,7 @@ export const projects = [
 
     images: [
       
-      "./src/assets/images/projects/project3/proj3img0.gif",
+      proj3img0,
     ],
 
     technologies: ["Python", "Pytorch"],
@@ -41,8 +49,8 @@ export const projects = [
     date: "2022-06",
 
     images: [
-      "./src/assets/images/projects/project0/proj0img0.png",
-      "./src/assets/images/projects/project0/proj0img1.png",
+      proj0img0,
+      proj0img1,
     ],
 
     technologies: ["Blender", "Python","bpy"],
@@ -66,8 +74,8 @@ export const projects = [
     date: "2024-08",
 
     images: [
-      "./src/assets/images/projects/project1/proj1img0.png",
-      "./src/assets/images/projects/project1/proj1img1.png",
+      proj1img0,
+      proj1img1,
     ],
 
     technologies: ["C++", "OpenGL","GLSL"],

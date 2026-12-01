@@ -86,15 +86,6 @@ export const interestsData = [
 
         sections: [
             {
-                label: "Application domains",
-                items: [
-                    { text: "Medicine" },
-                    { text: "Engineering" },
-                    { text: "Physics" },
-                    // { text: "Biology" },
-                ]
-            },
-            {
                 label: "Visualization objectives",
                 items: [
                     { text: "Interactive exploration" },
@@ -102,6 +93,16 @@ export const interestsData = [
                     { text: "Scientific communication" },
                 ]
             },
+            {
+                label: "Application domains",
+                items: [
+                    { text: "Medical" },
+                    { text: "Engineering" },
+                    { text: "Physics" },
+                    // { text: "Biology" },
+                ]
+            },
+            
         ]
     },
 ];

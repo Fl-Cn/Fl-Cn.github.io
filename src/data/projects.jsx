@@ -2,7 +2,10 @@ import proj0img0 from '../assets/images/projects/project0/proj0img0.png'
 import proj0img1 from '../assets/images/projects/project0/proj0img1.png'
 import proj1img0 from "../assets/images/projects/project1/proj1img0.png"
 import proj1img1 from "../assets/images/projects/project1/proj1img1.png"
+import proj2img0 from "../assets/images/projects/project2/proj2img0.png"
 import proj3img0 from  "../assets/images/projects/project3/proj3img0.gif"
+import proj4img0 from  "../assets/images/projects/project4/proj4img0.png"
+import proj5img0 from  "../assets/images/projects/project5/proj5img0.png"
 
 
 
@@ -102,6 +105,7 @@ export const projects = [
     date: "2025-08",
 
     images: [
+      proj2img0,
 
     ],
 
@@ -109,5 +113,38 @@ export const projects = [
     github: undefined,
   },
 
+  {
+    id: "patch-quilting",
+    title: "Course Project - Patch Quilting for Texture Synthesis",
+    description :{
+      text:
+      "An implementation of the Patch-Based Texture Synthesis Method by Efros and Freeman (2001) for the Image Statistical Methods course of the ID3D Master."},
+
+    images: [
+      proj4img0,
+    ],
+    date: "2026-11",
+
+    technologies: ["Python", "NumPy"],
+    github: undefined,
+  },
+
+  {
+    id: "implicit-procedural",
+    title: "Implicit Surfaces and Procedural Modeling",
+    description :{
+      text:
+      "Implementation of a Projectile Simulation with Implicit Surfaces and Sphere-Tracing-Based Collision Detection for the Geometric Modeling course of the ID3D Master."},
+
+    images: [
+      proj5img0,
+    ],
+    date: "2026-11",
+
+    technologies: ["C++"],
+    github: undefined,
+  },
 
 ];
+
+
